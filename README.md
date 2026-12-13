@@ -22,23 +22,23 @@ Operations and Data Analyst with **2 years 11 months of experience at Capgemini*
 
 ---
 
-### 📊 Featured Data Analytics Projects
+## 📊 Featured Data Analytics Projects
 
-#### 1. 📱 [PhonePe Digital Payments Analysis](https://github.com) `Python`
-* Analyzed multi-sheet transaction and demographic data across **36 Indian states/UTs and 736 districts (2018–2021)**.
-* Surfaced **20%+ quarterly transaction growth**, identified top spending states, and uncovered a moderate positive correlation (**r = 0.419**) between population density and transaction volume.
+1. 📱 **[PhonePe Digital Payments Analysis](https://github.com)** `Python`
+   * Analyzed multi-sheet transaction and demographic data across 36 Indian states/UTs and 736 districts (2018–2021).
+   * Surfaced **20%+** quarterly transaction growth, identified top spending states, and uncovered a moderate positive correlation (`r = 0.419`) between population density and transaction volume.
 
-#### 2. 🛒 Retail Analytics `SQL`
-* Segmented customers and ranked product performance trends across retail transactions using **Joins, CTEs, Subqueries, and Window Functions**.
+2. 🛒 **[Retail Analytics & RFM Segmentation](https://github.com)** `SQL`
+   * Performed end-to-end MySQL data cleaning, exploratory analysis, and RFM customer segmentation across retail transactions using Joins, CTEs, Subqueries, and Window Functions.
 
-#### 3. 🎬 Netflix Content Performance `Power BI`
-* Profiled **5,283 IMDb records** using **DAX** measures to build interactive dashboards comparing genre ratings, release trends, and audience engagement.
+3. 🎬 **Netflix Content Performance** `Power BI`
+   * Profiled **5,283** IMDb records using DAX measures to build interactive dashboards comparing genre ratings, release trends, and audience engagement.
 
-#### 4. 🏡 Staycation.com Property Pricing `Tableau`
-* Analyzed **5,000+ property listings** to map geographic pricing patterns and flag undervalued properties priced **~15% below market comparables**.
+4. 🏠 **[StayCatin.com Property Pricing & Coastal Performance](https://github.com)** `Tableau` | [Live Dashboard](https://tableau.com)
+   * Built an interactive 2×2 executive dashboard and 4-slide storyboard analyzing San Diego property earnings (led by **$113,772.00**), proving via regression (`R² = 0.006`) that booking volume outweighs nightly rates, and mapping coastal revenue dominance (**Pacific Beach $5.76M**).
 
-#### 5. 📈 India CPI Inflation Analysis `Advanced Excel`
-* Quantified **2017–2023 urban and rural inflation shifts** across **15+ subcategories** using Power Query, PivotTables, YoY analysis, and statistical correlation to evaluate COVID-19 impact.
+5. 📈 **[India CPI Inflation Analysis](https://github.com)** `Advanced Excel`
+   * Quantified 2013–2023 urban and rural inflation trends across **15+ subcategories** using Power Query, PivotTables, YoY analysis, and crude oil price correlation to evaluate COVID-19 impact.
 
 ---
 
