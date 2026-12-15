@@ -31,8 +31,10 @@ Operations and Data Analyst with **2 years 11 months of experience at Capgemini*
 2. 🛒 **[Retail Analytics & RFM Segmentation](https://github.com/sudeshna27biswas-dotcom/mysql-retail-analytics-case-study)** `SQL`
    * Performed end-to-end MySQL data cleaning, exploratory analysis, and RFM customer segmentation across retail transactions using Joins, CTEs, Subqueries, and Window Functions.
 
-3. 🎬 **Netflix Content Performance** `Power BI`
-   * Profiled **5,283** IMDb records using DAX measures to build interactive dashboards comparing genre ratings, release trends, and audience engagement.
+3. ### 🎬 [Netflix Content Performance & Engagement Analysis (Power BI)](https://github.com)
+* **Tech Stack:** Power BI Desktop, Power Query (M), DAX
+* **Overview:** Analyzed **5,283 titles** across Netflix's global catalog to evaluate post-2010 release trends, runtime distributions (`runtime_hrs`), age certifications, and weighted IMDb audience engagement (`Rating*Votes`).
+* **Links:** [GitHub Repository](https://github.com) | [PDF Dashboard Report](https://github.com)
 
 4. 🏠 **[StayCatin.com Property Pricing & Coastal Performance](https://github.com/sudeshna27biswas-dotcom/staycatin-property-pricing-tableau)** `Tableau` | [Live Dashboard](https://public.tableau.com/app/profile/sudeshna.biswas/viz/Dashboard_SudeshnaBiswas/StayCatin_comBusinessInsightsforManagement)
    * Built an interactive 2×2 executive dashboard and 4-slide storyboard analyzing San Diego property earnings (led by **$113,772.00**), proving via regression (`R² = 0.006`) that booking volume outweighs nightly rates, and mapping coastal revenue dominance (**Pacific Beach $5.76M**).
